@@ -1,0 +1,113 @@
+.card {
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  box-shadow: var(--shadow);
+  min-height: 370px;
+  overflow: hidden;
+  position: relative;
+}
+
+.card::after {
+  background: linear-gradient(180deg, transparent 12%, rgba(9, 12, 10, 0.84) 78%);
+  content: "";
+  inset: 0;
+  position: absolute;
+}
+
+.visual {
+  inset: 0;
+  position: absolute;
+}
+
+.visual::before,
+.visual::after {
+  content: "";
+  position: absolute;
+}
+
+.padel .visual {
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.2) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.18) 1px, transparent 1px),
+    linear-gradient(135deg, #386978, #6d8f84 62%, #1e2d23);
+  background-size: 54px 54px, 54px 54px, auto;
+}
+
+.football .visual {
+  background:
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.06) 0 28px, transparent 28px 58px),
+    linear-gradient(135deg, #203d1f, #6d7e45 58%, #10180f);
+}
+
+.gym .visual {
+  background:
+    radial-gradient(circle at 76% 22%, rgba(245, 238, 223, 0.22), transparent 11rem),
+    linear-gradient(135deg, #181f19, #61704c 62%, #0d120e);
+}
+
+.symbol {
+  align-items: center;
+  background: rgba(245, 238, 223, 0.16);
+  border: 1px solid rgba(245, 238, 223, 0.24);
+  border-radius: 999px;
+  color: rgba(245, 238, 223, 0.9);
+  display: inline-flex;
+  height: 86px;
+  justify-content: center;
+  position: absolute;
+  right: 22px;
+  top: 22px;
+  width: 86px;
+}
+
+.symbol svg {
+  height: 40px;
+  width: 40px;
+}
+
+.content {
+  bottom: 0;
+  display: grid;
+  gap: 10px;
+  padding: 24px;
+  position: absolute;
+  z-index: 1;
+}
+
+.content p {
+  color: var(--sage);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.content h2 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 42px;
+  line-height: 0.96;
+  margin: 0;
+}
+
+.content span {
+  color: rgba(245, 238, 223, 0.84);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.content a {
+  align-items: center;
+  background: var(--cream);
+  border-radius: 999px;
+  color: #172215;
+  display: inline-flex;
+  font-size: 14px;
+  font-weight: 800;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 8px;
+  padding: 13px 16px;
+  width: fit-content;
+}

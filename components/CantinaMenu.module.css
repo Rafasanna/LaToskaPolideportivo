@@ -1,0 +1,190 @@
+.menuSection {
+  margin: 18px auto 0;
+  max-width: 1120px;
+}
+
+.frame {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0 1px, transparent 1px 18px),
+    linear-gradient(160deg, #73836f, #667763 60%, #52614f);
+  border: 1px solid rgba(245, 238, 223, 0.2);
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+  color: var(--cream);
+  overflow: hidden;
+  padding: 26px 22px 24px;
+  position: relative;
+}
+
+.frame::before {
+  border: 1px solid rgba(245, 238, 223, 0.2);
+  border-radius: 22px;
+  content: "";
+  inset: 13px;
+  pointer-events: none;
+  position: absolute;
+}
+
+.frame::after {
+  background:
+    radial-gradient(circle at 18% 82%, rgba(255, 255, 255, 0.14), transparent 4.5rem),
+    radial-gradient(circle at 86% 22%, rgba(255, 255, 255, 0.1), transparent 5rem);
+  content: "";
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+}
+
+.script {
+  color: rgba(255, 255, 255, 0.74);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 112px;
+  font-style: italic;
+  font-weight: 700;
+  left: -16px;
+  line-height: 0.8;
+  pointer-events: none;
+  position: absolute;
+  top: 26px;
+  white-space: nowrap;
+}
+
+.heading {
+  display: grid;
+  gap: 6px;
+  justify-items: center;
+  margin: 92px auto 24px;
+  position: relative;
+  text-align: center;
+  z-index: 1;
+}
+
+.heading span {
+  align-items: center;
+  border: 1px solid rgba(245, 238, 223, 0.28);
+  border-radius: 999px;
+  color: #fbf3df;
+  display: inline-flex;
+  height: 46px;
+  justify-content: center;
+  margin-bottom: 4px;
+  width: 46px;
+}
+
+.heading p {
+  color: rgba(245, 238, 223, 0.82);
+  align-items: center;
+  display: flex;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.heading p::before,
+.heading p::after {
+  background: rgba(245, 238, 223, 0.86);
+  content: "";
+  display: inline-block;
+  height: 2px;
+  margin: 0 10px;
+  width: 42px;
+}
+
+.heading h2 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(42px, 12vw, 66px);
+  line-height: 0.82;
+  margin: 0;
+}
+
+.menuList {
+  display: grid;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.menuList::after {
+  color: rgba(245, 238, 223, 0.18);
+  content: "burger  pizza  papas";
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 20px;
+  font-style: italic;
+  justify-self: center;
+  margin-top: 2px;
+}
+
+.menuList li {
+  align-items: center;
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.menuList span {
+  border-bottom: 1px solid rgba(245, 238, 223, 0.2);
+  color: #fff9ea;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.15;
+  padding: 0 0 9px;
+}
+
+.menuList li:nth-last-child(-n + 3)::before {
+  color: rgba(245, 238, 223, 0.25);
+  content: "////";
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  letter-spacing: 0.2em;
+  margin-bottom: 2px;
+}
+
+.whatsappMenu {
+  align-items: center;
+  background: #f7efd9;
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  border-radius: 999px;
+  color: #1e2b1c;
+  display: inline-flex;
+  font-size: 14px;
+  font-weight: 900;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 22px;
+  min-height: 50px;
+  padding: 14px 18px;
+  position: relative;
+  width: 100%;
+  z-index: 1;
+}
+
+@media (min-width: 760px) {
+  .frame {
+    padding: 42px;
+  }
+
+  .script {
+    font-size: 168px;
+    top: 28px;
+  }
+
+  .menuList {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 34px;
+  }
+
+  .menuList::after {
+    grid-column: 1 / -1;
+  }
+
+  .whatsappMenu {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 320px;
+  }
+}

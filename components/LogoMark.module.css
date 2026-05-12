@@ -1,0 +1,31 @@
+.logo {
+  align-items: center;
+  background: #74836f;
+  border: 1px solid rgba(245, 238, 223, 0.1);
+  border-radius: 999px;
+  box-shadow: 0 18px 56px rgba(0, 0, 0, 0.28);
+  color: #fbfbf4;
+  display: inline-flex;
+  flex: 0 0 auto;
+  height: 108px;
+  justify-content: center;
+  width: 108px;
+}
+
+.small {
+  height: 42px;
+  width: 42px;
+}
+
+.logo svg {
+  height: 72%;
+  width: 72%;
+}
+
+.logo path {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 7;
+}

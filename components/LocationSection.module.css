@@ -1,0 +1,100 @@
+.location {
+  background: rgba(245, 238, 223, 0.94);
+  border: 1px solid rgba(245, 238, 223, 0.4);
+  border-radius: 26px;
+  box-shadow: var(--shadow);
+  color: #162115;
+  display: grid;
+  gap: 18px;
+  margin: 18px auto 0;
+  max-width: 1120px;
+  padding: 22px;
+}
+
+.copy {
+  display: grid;
+  gap: 10px;
+}
+
+.copy p {
+  color: #66764e;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.copy h2 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 38px;
+  line-height: 1;
+  margin: 0;
+}
+
+.copy span {
+  color: rgba(22, 33, 21, 0.74);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.copy a {
+  align-items: center;
+  background: #21301f;
+  border-radius: 999px;
+  color: #fbf2df;
+  display: inline-flex;
+  font-size: 14px;
+  font-weight: 800;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 6px;
+  padding: 14px 16px;
+  width: fit-content;
+}
+
+.mapCard {
+  align-content: center;
+  background:
+    linear-gradient(90deg, rgba(20, 28, 20, 0.1) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(20, 28, 20, 0.1) 1px, transparent 1px),
+    #e4ecd3;
+  background-size: 28px 28px;
+  border: 1px solid rgba(22, 33, 21, 0.1);
+  border-radius: 22px;
+  display: grid;
+  justify-items: center;
+  min-height: 210px;
+  padding: 24px;
+  text-align: center;
+}
+
+.mapPin {
+  align-items: center;
+  background: #263722;
+  border-radius: 999px;
+  color: #f7efd9;
+  display: inline-flex;
+  height: 62px;
+  justify-content: center;
+  margin-bottom: 12px;
+  width: 62px;
+}
+
+.mapCard strong {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 28px;
+}
+
+.mapCard span {
+  color: rgba(22, 33, 21, 0.68);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+@media (min-width: 760px) {
+  .location {
+    grid-template-columns: 1fr 1fr;
+    padding: 28px;
+  }
+}

@@ -1,0 +1,45 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap");
+
+:root {
+  --ink: #0c100d;
+  --deep: #080d0f;
+  --moss: #283827;
+  --olive: #73836f;
+  --sage: #cdddaf;
+  --cream: #f5eedf;
+  --paper: #fff9ec;
+  --muted: #c9c7b9;
+  --line: rgba(245, 238, 223, 0.16);
+  --shadow: 0 24px 70px rgba(0, 0, 0, 0.28);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 18% 4%, rgba(116, 131, 111, 0.18), transparent 28rem),
+    linear-gradient(180deg, #080d0f 0%, #111918 48%, #080d0f 100%);
+  color: var(--cream);
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: rgba(154, 170, 130, 0.35);
+}
