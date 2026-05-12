@@ -1,12 +1,12 @@
 .header {
   border: 1px solid var(--line);
-  border-radius: 32px;
+  border-radius: 34px;
   box-shadow: var(--shadow);
   display: grid;
   isolation: isolate;
   margin: 0 auto;
   max-width: 1120px;
-  min-height: 650px;
+  min-height: 670px;
   overflow: hidden;
   position: relative;
 }
@@ -84,7 +84,7 @@
 .content {
   align-self: center;
   display: grid;
-  gap: 17px;
+  gap: 19px;
   justify-items: center;
   padding: 36px 20px 30px;
   text-align: center;
@@ -100,16 +100,16 @@
 .kicker {
   color: rgba(245, 238, 223, 0.76);
   font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.16em;
+  font-weight: 700;
+  letter-spacing: 0.22em;
   margin: 0 0 3px;
   text-transform: uppercase;
 }
 
 .profile h1 {
   font-family: "Playfair Display", Georgia, serif;
-  font-size: clamp(58px, 18vw, 104px);
-  line-height: 0.88;
+  font-size: clamp(66px, 19vw, 118px);
+  line-height: 0.84;
   margin: 0;
 }
 
@@ -121,10 +121,10 @@
 }
 
 .subtitle {
-  color: rgba(245, 238, 223, 0.9);
-  font-size: 19px;
-  font-weight: 600;
-  line-height: 1.35;
+  color: rgba(245, 238, 223, 0.78);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.5;
   margin: 0;
   max-width: 420px;
 }
@@ -136,12 +136,12 @@
 }
 
 .tags span {
-  background: rgba(245, 238, 223, 0.1);
+  background: rgba(245, 238, 223, 0.08);
   border: 1px solid rgba(245, 238, 223, 0.2);
   border-radius: 999px;
   color: #f8f0df;
   font-size: 13px;
-  font-weight: 800;
+  font-weight: 700;
   padding: 9px 12px;
 }
 
@@ -153,7 +153,7 @@
   color: rgba(245, 238, 223, 0.92);
   display: inline-flex;
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 600;
   gap: 9px;
   justify-content: center;
   padding: 14px 16px;

@@ -1,45 +1,56 @@
 .quickLinks {
-  margin: 22px auto 0;
+  margin: 46px auto 0;
   max-width: 1120px;
 }
 
 .sectionIntro {
-  margin: 0 0 12px;
+  margin: 0 0 18px;
 }
 
 .sectionIntro p {
   color: var(--sage);
   font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.15em;
+  font-weight: 700;
+  letter-spacing: 0.2em;
   margin: 0 0 7px;
   text-transform: uppercase;
 }
 
 .sectionIntro h2 {
   font-family: "Playfair Display", Georgia, serif;
-  font-size: 32px;
+  font-size: clamp(38px, 8vw, 58px);
   line-height: 1;
   margin: 0;
 }
 
 .grid {
   display: grid;
-  gap: 12px;
+  gap: 14px;
 }
 
 .card {
   align-items: center;
-  background: rgba(245, 238, 223, 0.94);
-  border: 1px solid rgba(245, 238, 223, 0.55);
-  border-radius: 22px;
-  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.18);
+  backdrop-filter: blur(16px);
+  background: linear-gradient(145deg, rgba(245, 238, 223, 0.94), rgba(223, 233, 207, 0.86));
+  border: 1px solid rgba(245, 238, 223, 0.42);
+  border-radius: 24px;
+  box-shadow: var(--shadow-soft);
   color: #152015;
   display: grid;
   gap: 13px;
   grid-template-columns: auto 1fr;
   min-height: 126px;
   padding: 18px;
+  transition:
+    box-shadow 260ms ease,
+    transform 260ms ease,
+    border-color 260ms ease;
+}
+
+.card:hover {
+  border-color: rgba(245, 238, 223, 0.74);
+  box-shadow: 0 24px 74px rgba(0, 0, 0, 0.22);
+  transform: translateY(-4px);
 }
 
 .icon {
@@ -60,12 +71,13 @@
 
 .copy strong {
   font-size: 18px;
+  letter-spacing: -0.01em;
 }
 
 .copy small {
   color: rgba(21, 32, 21, 0.72);
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 500;
   line-height: 1.4;
 }
 
@@ -90,7 +102,7 @@
   .card {
     align-content: start;
     grid-template-columns: 1fr;
-    min-height: 220px;
+    min-height: 236px;
   }
 
   .action {

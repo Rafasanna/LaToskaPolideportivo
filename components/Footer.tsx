@@ -10,10 +10,27 @@ export function Footer() {
     <footer className={styles.footer}>
       <div className={styles.brand}>
         <LogoMark small />
-        <p>La Toska — Polideportivo</p>
+        <div>
+          <strong>La Toska</strong>
+          <p>Polideportivo</p>
+        </div>
+      </div>
+
+      <div className={styles.info}>
+        <div>
+          <span>Ubicación</span>
+          <a href={siteConfig.links.maps} target="_blank" rel="noreferrer">
+            {siteConfig.address}
+          </a>
+        </div>
+        <div>
+          <span>Horarios</span>
+          <p>{siteConfig.hours}</p>
+        </div>
       </div>
 
       <nav aria-label="Links rápidos">
+        <span>Accesos</span>
         <a href={siteConfig.links.padel} target="_blank" rel="noreferrer">
           Pádel
         </a>
@@ -23,10 +40,20 @@ export function Footer() {
         <a href={siteConfig.links.gym} target="_blank" rel="noreferrer">
           Gym
         </a>
+        <a href={siteConfig.links.salon} target="_blank" rel="noreferrer">
+          Salón
+        </a>
+      </nav>
+
+      <div className={styles.social}>
+        <span>Contacto</span>
         <a href={siteConfig.links.whatsapp} target="_blank" rel="noreferrer">
           WhatsApp
         </a>
-      </nav>
+        <a href={siteConfig.instagram} target="_blank" rel="noreferrer">
+          Instagram
+        </a>
+      </div>
 
       <a className={styles.credit} href={rafaelaWhatsapp} target="_blank" rel="noreferrer">
         Página diseñada y creada por Rafaela Sanna

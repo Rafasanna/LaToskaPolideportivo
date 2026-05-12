@@ -5,12 +5,14 @@ import { LocationSection } from "@/components/LocationSection";
 import { ProgramSections } from "@/components/ProgramSections";
 import { QuickLinks } from "@/components/QuickLinks";
 import { SectionCard } from "@/components/SectionCard";
+import { TopNav } from "@/components/TopNav";
 import { siteConfig } from "@/lib/siteConfig";
 import styles from "./page.module.css";
 
 export default function Home() {
   return (
     <main className={styles.page}>
+      <TopNav />
       <Header />
       <QuickLinks />
 

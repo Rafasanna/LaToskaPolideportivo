@@ -9,10 +9,8 @@
   gap: 4px;
   height: 46px;
   justify-items: center;
-  left: 18px;
   padding: 0;
-  position: absolute;
-  top: 18px;
+  position: relative;
   width: 46px;
   z-index: 5;
 }

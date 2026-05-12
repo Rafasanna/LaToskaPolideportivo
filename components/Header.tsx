@@ -2,13 +2,11 @@ import { siteConfig } from "@/lib/siteConfig";
 import styles from "./Header.module.css";
 import { Icon } from "./Icons";
 import { LogoMark } from "./LogoMark";
-import { SideMenu } from "./SideMenu";
 import { ClubMoments } from "./ClubMoments";
 
 export function Header() {
   return (
     <header className={styles.header}>
-      <SideMenu />
       <div className={styles.heroVisual} aria-hidden="true" />
       <div className={styles.energyLines} aria-hidden="true">
         <span />
@@ -27,12 +25,6 @@ export function Header() {
         </div>
 
         <p className={styles.subtitle}>{siteConfig.subtitle}</p>
-
-        <div className={styles.tags} aria-label="Actividades">
-          {siteConfig.tags.map((tag) => (
-            <span key={tag}>{tag}</span>
-          ))}
-        </div>
 
         <a
           className={styles.address}

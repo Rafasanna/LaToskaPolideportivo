@@ -4,6 +4,8 @@ export const siteConfig = {
   description:
     "Fútbol, pádel, gimnasio y cantina en Alberdi 3800, Concepción del Uruguay.",
   address: "Alberdi 3800, Concepción del Uruguay",
+  hours: "Abierto todos los días",
+  instagram: "https://www.instagram.com/latoskacdu/",
   tags: ["Fútbol", "Pádel", "Gym", "Cantina"],
   links: {
     padel: "https://clubo.com.ar/clubs/latoskapadel-er",
